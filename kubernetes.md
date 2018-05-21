@@ -17,7 +17,7 @@
 ## Makefile
 Каждый сервис может полностью управляться из собственного makefile. Makefile сделаны однотипно
 
-``
+`
 start: # запуск "наживую" в virtualenv на машине
 
 start_4_docker: # команда запуска для docker без virtualenv
@@ -52,4 +52,4 @@ kubernetes_buildnload:  # собираем новый образ с инкрем
 
 kubernetes_update_image: # выкатить текущую версию image на kubernetes
 
-``
+`

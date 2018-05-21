@@ -53,3 +53,12 @@ kubernetes_buildnload:  # собираем новый образ с инкрем
 kubernetes_update_image: # выкатить текущую версию image на kubernetes
 
 ```
+
+## Minikube
+Для локальных машин, можно использовать Minikube ноду. Minikube позволяет использовать kubernetes у вас на машине. 
+**_ВАЖНОЕ ЗАМЕЧАНИЕ_**
+У Minikube свой docker service и перед работай с ним, надо переключиться на этот сервис командой
+```
+eval $(minikube docker-env)
+```
+из make-ов это переключение было выпилено и оставлено только в комментариях к главному makefile. Т.е. если вы что либо хотите сделать  с кластером minikube вы должны сначала выполнить эту команду `eval $(minikube docker-env)`.

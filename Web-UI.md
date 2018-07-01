@@ -1,6 +1,9 @@
 ## Mockups
-### Objects page
+### Main page
 ![](https://user-images.githubusercontent.com/7848847/41226238-93eeed1e-6d79-11e8-88fa-c24dc93cef26.png)
+
+### Object page
+![](https://pp.userapi.com/c831108/v831108267/12aa58/zPLPn589FkQ.jpg)
 
 ### Finance page
 ![](https://pp.userapi.com/c848416/v848416472/3cab/LsKFiDMLE_s.jpg)

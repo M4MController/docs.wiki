@@ -23,7 +23,7 @@ There are two types of grid:
 - **Static grid.**
   Columns width are equal and static
   Number of columns depends on container width. Columns width is static.
-  ![](https://pp.userapi.com/c848416/v848416915/3add/ZJVVVTww_y0.jpg)
+  ![](https://user-images.githubusercontent.com/7848847/43666632-4f964fd0-977d-11e8-8c7e-3bf11c7a4bc4.png)
 ### Typography
 All text height and line height must be multiples of grid step.
 

@@ -81,6 +81,7 @@ http://142.93.108.222:5000/sensor/1/get_data
 User Controllers: 
 
 http://142.93.108.222:5000/controller/get_user_controllers
+```
 {'code': 0,
  'msg': [{'activation_date': 'string',
           'adres': 'string',
@@ -91,6 +92,8 @@ http://142.93.108.222:5000/controller/get_user_controllers
           'name': 'string',
           'object_id': 1,
           'status': 0}]}
+```
+
 Get User Objects
 
 http://142.93.108.222:5000/object/get_user_objects

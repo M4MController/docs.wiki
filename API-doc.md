@@ -130,6 +130,7 @@ http://142.93.108.222:5000/v2/user/relations
 User Info:
 
 http://142.93.108.222:5000/user/user_info
+```
 {'code': 0,
  'msg': {'birth_day': '123341',
          'citizenship': 'РФ',
@@ -145,3 +146,4 @@ http://142.93.108.222:5000/user/user_info
          'registration_addres': 'Улица',
          'second_name': 'Иванович',
          'sex': True}}
+```

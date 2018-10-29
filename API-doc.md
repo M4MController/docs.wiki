@@ -1,10 +1,12 @@
 Register Controller
+
+http://192.168.39.236:30952/v2/controller
 ```
 {'code': 0,
  'msg': {'activation_date': None,
          'controller_type': 1,
          'deactivation_date': None,
-         'id': 25,
+         'id': 27,
          'mac': 'd5:f6:60:dc:d3:ee',
          'meta': '',
          'name': '',
@@ -12,14 +14,15 @@ Register Controller
          'payments': {'charge': 0, 'for_payment': 0, 'overpayment': 0},
          'status': 0}}
 ```
-
 Activate Controller
+
+http://192.168.39.236:30952/v2/controller/27/activate
 ```
 {'code': 0,
  'msg': {'activation_date': None,
          'controller_type': 1,
          'deactivation_date': None,
-         'id': 25,
+         'id': 27,
          'mac': 'd5:f6:60:dc:d3:ee',
          'meta': 'Мета нового контроллера',
          'name': 'Новый контроллер',
@@ -27,8 +30,9 @@ Activate Controller
          'payments': {'charge': 0, 'for_payment': 0, 'overpayment': 0},
          'status': 0}}
 ```
-
 .Create Sensor
+
+http://192.168.39.236:30952/v2/sensor
 ```
 {'code': 0,
  'msg': {'activation_date': 1540771200,
@@ -46,13 +50,12 @@ Activate Controller
                                 'name': 'Электричество',
                                 'type': 'daynight_tariff',
                                 'vals': {'day': 6.19, 'night': 1.92}}},
-         'id': 12,
+         'id': 13,
          'last_value': None,
          'name': 'Имясенсора',
          'payments': {'charge': 1935, 'for_payment': 1935, 'overpayment': 0},
          'stats': {'month': 0.0, 'prev_month': 0.0, 'prev_year': 0.0}}}
 ```
-
 .Controller Sensors: 
 
 http://192.168.39.236:30952/controller/1/get_sensors
@@ -104,6 +107,12 @@ http://192.168.39.236:30952/controller/1/get_sensors
           'company': 'Имякомпании',
           'deactivation_date': None,
           'id': 12,
+          'name': 'Имясенсора',
+          'sensor_type': 1},
+         {'activation_date': 1540771200,
+          'company': 'Имякомпании',
+          'deactivation_date': None,
+          'id': 13,
           'name': 'Имясенсора',
           'sensor_type': 1}]}
 ```
@@ -343,6 +352,35 @@ http://192.168.39.236:30952/v2/controller/1/relations
                                    'overpayment': 0},
                       'stats': {'month': 0.0,
                                 'prev_month': 0.0,
+                                'prev_year': 0.0}},
+                     {'activation_date': 1540771200,
+                      'characteristics': {'sensor_type': 1,
+                                          'unit_of_measurement': 'кВт'},
+                      'controller_id': 1,
+                      'deactivation_date': None,
+                      'finance': {'payment_id': '973363-379-52',
+                                  'service_company': {'address': 'Фортунатовская '
+                                                                 'ул., 33/44, '
+                                                                 'Москва, '
+                                                                 '105187',
+                                                      'bank_account_id': '973363-379-52',
+                                                      'id': 1,
+                                                      'name': 'Мосэнергосбыт',
+                                                      'phone': '8 (495) '
+                                                               '981-98-19'},
+                                  'tariff': {'id': 1,
+                                             'name': 'Электричество',
+                                             'type': 'daynight_tariff',
+                                             'vals': {'day': 6.19,
+                                                      'night': 1.92}}},
+                      'id': 13,
+                      'last_value': None,
+                      'name': 'Имясенсора',
+                      'payments': {'charge': 1935,
+                                   'for_payment': 1935,
+                                   'overpayment': 0},
+                      'stats': {'month': 0.0,
+                                'prev_month': 0.0,
                                 'prev_year': 0.0}}]}}
 ```
 .Controller Stats 
@@ -368,6 +406,22 @@ http://192.168.39.236:30952/object/1/get_object_controllers
           'controller_type': 1,
           'deactivation_date': None,
           'id': 25,
+          'mac': 'd5:f6:60:dc:d3:ee',
+          'meta': 'Мета нового контроллера',
+          'name': 'Новый контроллер',
+          'status': 0},
+         {'activation_date': None,
+          'controller_type': 1,
+          'deactivation_date': None,
+          'id': 26,
+          'mac': 'd5:f6:60:dc:d3:ee',
+          'meta': 'Мета нового контроллера',
+          'name': 'Новый контроллер',
+          'status': 0},
+         {'activation_date': None,
+          'controller_type': 1,
+          'deactivation_date': None,
+          'id': 27,
           'mac': 'd5:f6:60:dc:d3:ee',
           'meta': 'Мета нового контроллера',
           'name': 'Новый контроллер',
@@ -408,6 +462,30 @@ http://192.168.39.236:30952/v2/object/1/relations
                           'controller_type': 1,
                           'deactivation_date': None,
                           'id': 25,
+                          'mac': 'd5:f6:60:dc:d3:ee',
+                          'meta': 'Мета нового контроллера',
+                          'name': 'Новый контроллер',
+                          'object_id': 1,
+                          'payments': {'charge': 0,
+                                       'for_payment': 0,
+                                       'overpayment': 0},
+                          'status': 0},
+                         {'activation_date': None,
+                          'controller_type': 1,
+                          'deactivation_date': None,
+                          'id': 26,
+                          'mac': 'd5:f6:60:dc:d3:ee',
+                          'meta': 'Мета нового контроллера',
+                          'name': 'Новый контроллер',
+                          'object_id': 1,
+                          'payments': {'charge': 0,
+                                       'for_payment': 0,
+                                       'overpayment': 0},
+                          'status': 0},
+                         {'activation_date': None,
+                          'controller_type': 1,
+                          'deactivation_date': None,
+                          'id': 27,
                           'mac': 'd5:f6:60:dc:d3:ee',
                           'meta': 'Мета нового контроллера',
                           'name': 'Новый контроллер',
@@ -659,6 +737,35 @@ http://192.168.39.236:30952/v2/object/1/relations
                                    'overpayment': 0},
                       'stats': {'month': 0.0,
                                 'prev_month': 0.0,
+                                'prev_year': 0.0}},
+                     {'activation_date': None,
+                      'characteristics': {'sensor_type': 1,
+                                          'unit_of_measurement': 'кВт'},
+                      'controller_id': 1,
+                      'deactivation_date': None,
+                      'finance': {'payment_id': '973363-379-52',
+                                  'service_company': {'address': 'Фортунатовская '
+                                                                 'ул., 33/44, '
+                                                                 'Москва, '
+                                                                 '105187',
+                                                      'bank_account_id': '973363-379-52',
+                                                      'id': 1,
+                                                      'name': 'Мосэнергосбыт',
+                                                      'phone': '8 (495) '
+                                                               '981-98-19'},
+                                  'tariff': {'id': 1,
+                                             'name': 'Электричество',
+                                             'type': 'daynight_tariff',
+                                             'vals': {'day': 6.19,
+                                                      'night': 1.92}}},
+                      'id': 13,
+                      'last_value': None,
+                      'name': 'Имясенсора',
+                      'payments': {'charge': 1935,
+                                   'for_payment': 1935,
+                                   'overpayment': 0},
+                      'stats': {'month': 0.0,
+                                'prev_month': 0.0,
                                 'prev_year': 0.0}}]}}
 ```
 .Sensor Data
@@ -720,10 +827,16 @@ http://192.168.39.236:30952/object/get_user_objects
           'id': 14,
           'name': 'MyTestObjectName'},
          {'address': 'MyTestObjectAddress',
+          'id': 22,
+          'name': 'MyTestObjectName'},
+         {'address': 'MyTestObjectAddress',
           'id': 16,
           'name': 'MyTestObjectName'},
          {'address': 'MyTestObjectAddress',
           'id': 19,
+          'name': 'MyTestObjectName'},
+         {'address': 'MyTestObjectAddress',
+          'id': 21,
           'name': 'MyTestObjectName'},
          {'address': 'MyTestObjectAddress',
           'id': 15,
@@ -770,6 +883,30 @@ http://192.168.39.236:30952/v2/user/relations
                          {'activation_date': None,
                           'controller_type': 1,
                           'deactivation_date': None,
+                          'id': 26,
+                          'mac': 'd5:f6:60:dc:d3:ee',
+                          'meta': 'Мета нового контроллера',
+                          'name': 'Новый контроллер',
+                          'object_id': 1,
+                          'payments': {'charge': 0,
+                                       'for_payment': 0,
+                                       'overpayment': 0},
+                          'status': 0},
+                         {'activation_date': None,
+                          'controller_type': 1,
+                          'deactivation_date': None,
+                          'id': 27,
+                          'mac': 'd5:f6:60:dc:d3:ee',
+                          'meta': 'Мета нового контроллера',
+                          'name': 'Новый контроллер',
+                          'object_id': 1,
+                          'payments': {'charge': 0,
+                                       'for_payment': 0,
+                                       'overpayment': 0},
+                          'status': 0},
+                         {'activation_date': None,
+                          'controller_type': 1,
+                          'deactivation_date': None,
                           'id': 15,
                           'mac': 'd5:f6:60:dc:d3:ee',
                           'meta': 'Мета нового контроллера',
@@ -794,6 +931,13 @@ http://192.168.39.236:30952/v2/user/relations
                                    'year_avg': 5316},
                       'user_id': 1},
                      {'address': 'MyTestObjectAddress',
+                      'id': 22,
+                      'name': 'MyTestObjectName',
+                      'payments': {'current_month': 5489,
+                                   'prev_year': 5427,
+                                   'year_avg': 5316},
+                      'user_id': 1},
+                     {'address': 'MyTestObjectAddress',
                       'id': 16,
                       'name': 'MyTestObjectName',
                       'payments': {'current_month': 5489,
@@ -802,6 +946,13 @@ http://192.168.39.236:30952/v2/user/relations
                       'user_id': 1},
                      {'address': 'MyTestObjectAddress',
                       'id': 19,
+                      'name': 'MyTestObjectName',
+                      'payments': {'current_month': 5489,
+                                   'prev_year': 5427,
+                                   'year_avg': 5316},
+                      'user_id': 1},
+                     {'address': 'MyTestObjectAddress',
+                      'id': 21,
                       'name': 'MyTestObjectName',
                       'payments': {'current_month': 5489,
                                    'prev_year': 5427,
@@ -1066,18 +1217,50 @@ http://192.168.39.236:30952/v2/user/relations
                                    'overpayment': 0},
                       'stats': {'month': 0.0,
                                 'prev_month': 0.0,
+                                'prev_year': 0.0}},
+                     {'activation_date': 1540771200,
+                      'characteristics': {'sensor_type': 1,
+                                          'unit_of_measurement': 'кВт'},
+                      'controller_id': 1,
+                      'deactivation_date': None,
+                      'finance': {'payment_id': '973363-379-52',
+                                  'service_company': {'address': 'Фортунатовская '
+                                                                 'ул., 33/44, '
+                                                                 'Москва, '
+                                                                 '105187',
+                                                      'bank_account_id': '973363-379-52',
+                                                      'id': 1,
+                                                      'name': 'Мосэнергосбыт',
+                                                      'phone': '8 (495) '
+                                                               '981-98-19'},
+                                  'tariff': {'id': 1,
+                                             'name': 'Электричество',
+                                             'type': 'daynight_tariff',
+                                             'vals': {'day': 6.19,
+                                                      'night': 1.92}}},
+                      'id': 13,
+                      'last_value': None,
+                      'name': 'Имясенсора',
+                      'payments': {'charge': 1935,
+                                   'for_payment': 1935,
+                                   'overpayment': 0},
+                      'stats': {'month': 0.0,
+                                'prev_month': 0.0,
                                 'prev_year': 0.0}}]}}
 ```
 .Register Object
 
+http://192.168.39.236:30952/v2/object
+```
 {'code': 0,
  'msg': {'address': 'MyTestObjectAddress',
-         'id': 21,
+         'id': 23,
          'name': 'MyTestObjectName',
          'payments': {'current_month': 5489,
                       'prev_year': 5427,
                       'year_avg': 5316},
          'user_id': 1}}
+```
 .User Info:
 
 http://192.168.39.236:30952/user/user_info

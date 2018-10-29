@@ -1,5 +1,5 @@
 Register Controller
-
+```
 {'code': 0,
  'msg': {'activation_date': None,
          'controller_type': 1,
@@ -11,8 +11,10 @@ Register Controller
          'object_id': 0,
          'payments': {'charge': 0, 'for_payment': 0, 'overpayment': 0},
          'status': 0}}
-Activate Controller
+```
 
+Activate Controller
+```
 {'code': 0,
  'msg': {'activation_date': None,
          'controller_type': 1,
@@ -24,8 +26,10 @@ Activate Controller
          'object_id': 1,
          'payments': {'charge': 0, 'for_payment': 0, 'overpayment': 0},
          'status': 0}}
-.Create Sensor
+```
 
+.Create Sensor
+```
 {'code': 0,
  'msg': {'activation_date': 1540771200,
          'characteristics': {'sensor_type': 1, 'unit_of_measurement': 'кВт'},
@@ -47,6 +51,8 @@ Activate Controller
          'name': 'Имясенсора',
          'payments': {'charge': 1935, 'for_payment': 1935, 'overpayment': 0},
          'stats': {'month': 0.0, 'prev_month': 0.0, 'prev_year': 0.0}}}
+```
+
 .Controller Sensors: 
 
 http://192.168.39.236:30952/controller/1/get_sensors
